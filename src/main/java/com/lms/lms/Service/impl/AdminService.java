@@ -2,6 +2,7 @@ package com.lms.lms.Service.impl;
 
 import com.lms.lms.DTO.AdminDTO;
 import com.lms.lms.DTO.UserDTO;
+import com.lms.lms.Enums.Role;
 import com.lms.lms.Model.Users;
 import com.lms.lms.Repos.UserRepo;
 import com.lms.lms.Service.AdminaService;
@@ -45,7 +46,7 @@ public class AdminService implements AdminaService {
     }
 
     public List<AdminDTO> getAllAdmins() {
-        List<Users> usersList = userRepo.findAll();
+        List<Users> usersList = userRepo.findbyRole(Role.ADMIN);
         return modelMapper.map(usersList,new TypeToken<ArrayList<UserDTO>>(){}.getType());
     }
 

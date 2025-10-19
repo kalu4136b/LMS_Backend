@@ -1,9 +1,6 @@
 package com.lms.lms.Model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -19,6 +16,8 @@ public class Users {
     private String username;
     private String password;
     private String email;
+
+    @Enumerated(EnumType.STRING)
     private String role;
 
     public Users() {
