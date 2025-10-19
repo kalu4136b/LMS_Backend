@@ -6,11 +6,11 @@ import lombok.Data;
 import java.time.LocalDateTime;
 import java.util.List;
 
-public class Task {
+
     @Data
     @Entity
     @Table(name = "tasks")
-    public class TaskEntity {
+    public class Task {
 
         @Id
         @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -21,6 +21,8 @@ public class Task {
         private int priority;     // lower number = higher priority
         private LocalDateTime startTime;
 
+
+
         @ElementCollection
         @CollectionTable(
                 name = "task_dependencies",
@@ -29,4 +31,4 @@ public class Task {
         @Column(name = "dependency_id")
         private List<Long>dependencies;
     }
-}
+
