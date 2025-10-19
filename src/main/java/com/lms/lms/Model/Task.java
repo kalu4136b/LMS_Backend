@@ -21,7 +21,53 @@ import java.util.List;
         private int priority;     // lower number = higher priority
         private LocalDateTime startTime;
 
+        public Long getId() {
+            return id;
+        }
 
+        public void setId(Long id) {
+            this.id = id;
+        }
+
+        public String getName() {
+            return name;
+        }
+
+        public void setName(String name) {
+            this.name = name;
+        }
+
+        public int getDuration() {
+            return duration;
+        }
+
+        public void setDuration(int duration) {
+            this.duration = duration;
+        }
+
+        public int getPriority() {
+            return priority;
+        }
+
+        public void setPriority(int priority) {
+            this.priority = priority;
+        }
+
+        public LocalDateTime getStartTime() {
+            return startTime;
+        }
+
+        public void setStartTime(LocalDateTime startTime) {
+            this.startTime = startTime;
+        }
+
+        public List<Long> getDependencies() {
+            return dependencies;
+        }
+
+        public void setDependencies(List<Long> dependencies) {
+            this.dependencies = dependencies;
+        }
 
         @ElementCollection
         @CollectionTable(
