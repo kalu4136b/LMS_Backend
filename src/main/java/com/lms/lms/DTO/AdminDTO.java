@@ -10,10 +10,8 @@ public class AdminDTO extends UserDTO  {
     private Long adminType;
 
 
-
-
     public AdminDTO() {
-        super.setRole("admin");
+        //super.setRole("admin");
     }
 
     public Long getAdminId() {
